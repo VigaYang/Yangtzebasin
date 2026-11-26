@@ -40,6 +40,22 @@ Some notebooks contain environment-specific absolute paths, including `/home/use
 - Observational CDD₂₆ and SPI₆ reference period: **1961–2022**; HadGEM quantile-mapping calibration: **1961–2013**.
 - HadGEM attribution: **525 factual and 525 counterfactual members**; reported uncertainty uses **1,000 bootstrap replicates**.
 - HadGEM JJA CDD₂₆ uses a **92/90 calendar adjustment**; precipitation is harmonised to **mm per 30 days** for SPI₆, without that JJA adjustment.
-- Compound energy stress is defined as **standardised summer CDD₂₆ minus predicted September SHA**. It is a climate-sensitive proxy, **not a direct measurement of electricity shortages or load shedding**.
+- Compound energy stress is defined as **standardised summer CDD₂₆ minus predicted summer SHA**. It is a climate-sensitive proxy, **not a direct measurement of electricity shortages or load shedding**.
 
 For reproducibility, retain the original directory names and check notebook input paths before running. Cite the accompanying manuscript and Zenodo record when using these materials.
+
+## Citation
+
+If you use the code or data provided in this repository, please cite the following resources.
+
+### Analysis code (GitHub)
+
+Yang, W. *et al.* (2026). *Attributing power-system stress to climate change during compound droughts and heatwaves: Analysis code*. GitHub.
+
+https://github.com/VigaYang/Yangtzebasin
+
+### Research data and code (Zenodo)
+
+Yang, W. *et al.* (2026). *Attributing power-system stress to climate change during compound droughts and heatwaves: Analysis code and data*. Zenodo.
+
+[https://doi.org/10.5281/zenodo.24564432]
