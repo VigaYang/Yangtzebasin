@@ -58,4 +58,4 @@ https://github.com/VigaYang/Yangtzebasin
 
 Yang, W. *et al.* (2026). *Attributing power-system stress to climate change during compound droughts and heatwaves: Analysis code and data*. Zenodo.
 
-[https://doi.org/10.5281/zenodo.24564432]
+https://doi.org/10.5281/zenodo.24564432
